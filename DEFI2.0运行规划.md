@@ -18,6 +18,14 @@
 
 以社区利益出发，我们把链分成了四个层次。后面各章会进行展开介绍，敬请关注。
 
+`公链层`：[节点指南](https://github.com/Coolliderr/KongFu-Chain/wiki/%E8%8A%82%E7%82%B9%E6%8C%87%E5%8D%97)
+
+`合约层`：[发币指南](https://github.com/Coolliderr/KongFu-Chain/wiki/%E5%8F%91%E5%B8%81%E6%8C%87%E5%8D%97)
+
+`挖矿层`：[挖矿指南](https://github.com/Coolliderr/KongFu-Chain/wiki/%E6%8C%96%E7%9F%BF%E6%8C%87%E5%8D%97)
+
+`生态层`：[生态指南](https://github.com/Coolliderr/KongFu-Chain/wiki/%E7%94%9F%E6%80%81%E6%8C%87%E5%8D%97)
+
 具体操作：
 
 * 发币方先质押一定的KFB，取得发币资质，然后向功夫链官网申请成为`矿工`
